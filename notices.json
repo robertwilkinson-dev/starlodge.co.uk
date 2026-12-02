@@ -1,8 +1,8 @@
 [
   {
     "id": 2,
-    "message": "THG Contracting are currently cutting down the wild life reserve. Raise an issue with them by calling 01254 54308",
-    "type": "error",
+    "message": "Work is currently underway to repair the embankment",
+    "type": "info",
     "active": true
   }
 ]
